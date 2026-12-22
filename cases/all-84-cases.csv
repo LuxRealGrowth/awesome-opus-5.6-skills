@@ -1,0 +1,730 @@
+﻿序号,分类,案例标题,作者,原帖链接,发布时间(Asia/Shanghai),赞,转推,收藏,回复,浏览,做了什么与关键做法,附带链接,可提炼的Skill方向,备注,原帖正文
+1,游戏 / 可交互 3D 世界,100+ 个 Opus 5.6 Agent 用代码重建曼哈顿，可在浏览器里骑车探索,@anmoltukrel,https://x.com/anmoltukrel/status/2135147978532737435,2026-12-22 06:58,11507,770,9417,550,1117074,Anthropic 员工在发布时展示：用 100+ 个 Opus 5.6 Agent 组成 swarm，用代码复刻曼哈顿，做成可骑车游览的网页。作者在 thread 里总结了 3 条经验：① 拆成很小的任务，例如一个 Agent 只做树，另一个测试全部 670 个自行车桩；② 让 Agent 自己做测试工具，例如一个机器人骑手四处找会卡住的地方，其他 Agent 随即修复；③ 派一个小队专门做一件事，例如几个 Agent 只拿到「make it faster」，加载等待从 48 秒降到 20 秒以内。,Demo: https://bikearoundnyc.com （备用 https://bikenyc.netlify.app ）；做法 thread: https://x.com/anmoltukrel/status/2135147981095506203,多 Agent 分工重建大型 3D 城市：小任务拆分 + 自动测试 Agent + 性能优化小队,,"Today we launched Opus 5.6 (our new model which is great at 3D!) 
+
+As part of testing, I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code, and you can bike around to explore!
+
+https://t.co/GNqXv185LG (best on desktop) 
+
+Here's what I learned building this: 
+
+🧵 https://t.co/glbqaOSfoS"
+2,游戏 / 可交互 3D 世界,1 小时做出可在浏览器运行的大浪冲浪游戏,@Leo_Elory,https://x.com/Leo_Elory/status/2135137966590984366,2026-12-22 06:18,11794,578,4075,609,1383181,让 Opus 5.6 做一款大浪冲浪游戏，耗时 1 小时；不用游戏引擎，只用代码和数学，完全在浏览器运行。该帖被大量转述（如 @Jakeronthia_ 补充为 Plain JavaScript + 自定义 WebGL2 shaders、实时水面物理）。,无,无引擎浏览器 3D 游戏 one-shot（原生 JS + WebGL shader + 水面物理）,,"I asked Opus 5.6 to build me a big wave surfing game
+
+1 hour of work
+
+No game engine just raw code and math
+
+Runs fully in the browser https://t.co/sK75u61vP2"
+3,游戏 / 可交互 3D 世界,用 Opus 5.6 做深海探索游戏《Slopwater》，浏览器版 + Unreal 版,@theo,https://x.com/theo/status/2135100311656366451,2026-12-22 03:49,3836,79,632,197,292486,"Theo 发帖「I made a thing (well, Opus 5.6 made a thing)」。同 thread 后续说明：浏览器可玩版本在 games.tslop.org/slopwater-opus/，预告片用浏览器版录制；另有 Unreal Engine 5.9 版本（Mac 2.2GB / Windows 3.4GB）；他回复称前后反复花了 4 天。",浏览器版: https://games.tslop.org/slopwater-opus/ ；thread: https://x.com/theo/status/2135104473207120158,深度打磨型 3D 游戏：先做浏览器版验证，再迁移到 Unreal 提升画质,,"I made a thing (well, Opus 5.6 made a thing) https://t.co/bqkWRw4Psq"
+4,游戏 / 可交互 3D 世界,3 小时做出暗黑奇幻 Boss 战游戏（Three.js + 自定义 shader）,@Leo_Elory,https://x.com/Leo_Elory/status/2135219553596743873,2026-12-22 11:43,497,43,294,63,68382,让 Opus 5.6 做暗黑奇幻 Boss 战游戏，耗时 3 小时；不用 Unity/Unreal，只用 Three.js 和自定义 shader，所有 3D 模型由代码生成，浏览器运行。,无,Three.js 动作/Boss 战游戏生成（模型全代码生成）,,"I asked Opus 5.6 to build me a dark fantasy boss fight game
+
+3 hours of work
+
+No Unity or Unreal
+
+Just Three.js and custom shaders
+
+Every 3D model generated from code
+
+Runs in the browser https://t.co/8loCJvfv06"
+5,游戏 / 可交互 3D 世界,花 1.51 亿 token、6 小时做出拆迁游戏，自写物理求解器,@adilinthewild,https://x.com/adilinthewild/status/2135131690951712842,2026-12-22 05:53,585,318,176,30,33066,"用 Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine 做拆迁游戏；Opus 自己写了一个自定义物理求解器，模拟 36,623 个独立碎片、由 128,102 个可断裂关节连接，在 Higgsfield GPU 上渲染。",无,大规模破坏物理：让模型自写物理求解器并接入 Blender/Unreal 管线,,"I spent 151 million tokens and 6 hours making this demolition game with Claude Opus 5.6, Higgsfield MCP, Blender, and Unreal Engine
+
+Opus wrote a custom physics solver to simulate 36,623 individual pieces held together by 128,102 breakable joints, all rendered on Higgsfield GPUs https://t.co/Q5cra15Y3x https://t.co/umClFG79Dr"
+6,游戏 / 可交互 3D 世界,单条 prompt 在 Unreal 里做开放世界赛车游戏，每圈世界都会变化,@higgsfield_ai,https://x.com/higgsfield_ai/status/2135155048070230497,2026-12-22 07:26,1632,395,860,65,174634,Higgsfield 让 Opus 5.6 用单条 prompt 做开放世界赛车：在 Unreal Engine 中，世界在圈与圈之间整体切换，从黄昏海岸公路穿过隧道进入夜晚未来城市；接 Higgsfield MCP 取素材、用 Blender 建模、经 Higgsfield GPU Harness 在 RTX PRO 6000 上渲染，共 7 小时。,无,多工具链游戏开发：MCP 取素材 + Blender 建模 + Unreal + GPU 渲染,,"We asked Claude Opus 5.6 to build the most ambitious racing game it could with a single prompt.
+
+“Build me an open-world racing game in Unreal Engine where the entire world changes between laps. Start on a coastal highway at sunset and switch to a futuristic city at night as I drive through a tunnel. Connect Higgsfield MCP for assets, use Blender for 3D modeling and render on an RTX PRO 6000 via Higgsfield GPU Harness to speed things up.”
+
+This is what 7 hours of game development looks like in 2026:"
+7,游戏 / 可交互 3D 世界,Opus 5.6 纯代码 one-shot 赛车模拟,@alexalbert__,https://x.com/alexalbert__/status/2135115179168072052,2026-12-22 04:48,7673,303,2122,255,1844016,Anthropic 的 Alex Albert 展示一个完全用代码 one-shot 出来的赛车模拟，称效果不错。,无,赛车/驾驶模拟 one-shot 生成,,Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW
+8,游戏 / 可交互 3D 世界,Blender 建模 A-10 疣猪，再用 Godot 做成可玩空战游戏,@ForkedPush,https://x.com/ForkedPush/status/2135294658268053989,2026-12-22 16:41,6,0,2,2,293,Opus 5.6 在 Blender 里建模 A-10 Warthog，并用 Godot 做成游戏，发布在 itch 上可玩。,试玩: https://forkedpush.itch.io/brrrrt-dogfight,Blender 建模 → Godot 游戏 → itch 发布的完整链路,,"Really loving the 3D modeling skills of Opus 5.6, it was able to model this A10 Warthog on blender and make a game out of it using Godot
+
+Play it on itch https://t.co/uzWFiHTUI7 https://t.co/byulUsVQz4 https://t.co/MgDkA9XfbA"
+9,游戏 / 可交互 3D 世界,C++17 + OpenGL 冲浪游戏，4 种巨浪,@qingzhoucloud,https://x.com/qingzhoucloud/status/2135308095081599332,2026-12-22 17:34,3,0,0,5,68,用 Opus 5.6 做冲浪游戏，有 4 种巨浪和多种冲浪动作；海水和浪花不错，手臂动作还有 bug；使用 C++17 + OpenGL，生成加修改断续花了 2–3 小时。,无,原生 C++/OpenGL 实时海浪游戏,,"我也用Opus 5.6了一款冲浪游戏
+
+有4种巨浪可以体验，还有好几种冲浪动作。
+
+海水和浪花都挺不错的，手臂动作还有些bug
+
+使用C++17+OpenGL，生成+修改断断续续花了2-3个小时。
+
+感受一下海上冲浪的刺激吧 https://t.co/cscdBBeGpE"
+10,游戏 / 可交互 3D 世界,把 App 数据做成可玩的 3D 小镇（Three.js）,@imeronn,https://x.com/imeronn/status/2135304813046862319,2026-12-22 17:21,3,0,0,0,135,用 Opus 5.6 和 Sonnet 5.6 + Three.js 把数据做成一个小镇，数据来自 appeeky，可在线游玩。,试玩: https://town.appeeky.com,数据可视化游戏化：把业务指标映射成 Three.js 小镇,,"I’ve always enjoyed the idea of turning boring numbers into a game, so I built this town with Claude Opus 5.6 and Sonnet 5.6  + @threejs 🤩. The numbers come from @appeeky. Thanks for 2x usage @ClaudeDevs 🫶
+
+Play here: https://t.co/EA9PC4f2lU https://t.co/RRPmaYpAqt"
+11,游戏 / 可交互 3D 世界,不到 24 小时做出 4 人联机游戏,@RichUmrella,https://x.com/RichUmrella/status/2135309673867911636,2026-12-22 17:41,1,0,0,0,11,用 Opus 5.6 在不到 24 小时内做了 4 人联机游戏：和朋友一起造奇葩机器、摧毁城堡，免费 demo 已放出。,Demo: https://richumbrella.itch.io/bre,多人联机小游戏快速原型,,"I built a 4-player multiplayer game using Claude Opus 5.6 in less than 24 hours.
+
+Build ridiculous machines with your friends and destroy castles.
+
+Free demo out now 👇
+https://t.co/cixD56Fx1m
+#ClaudeAI #GameDev #VibeCoding https://t.co/Rp8Px3ZA3e"
+12,游戏 / 可交互 3D 世界,把班加罗尔做成游戏（含当地交通）并做了预告片，代码开源,@sanjukannadiga1,https://x.com/sanjukannadiga1/status/2135309575251542157,2026-12-22 17:40,1,0,0,1,27,用 Opus 5.6 把 Bengaluru 做成游戏，并制作了游戏和预告片，附 GitHub 仓库。,GitHub: https://github.com/sanju3014/sanjay-city-life-2027,以真实城市为题材的开放小游戏 + 预告片,,"I turned Bengaluru into a game. Yes, the traffic is included. 🛵
+
+I made this game and trailer with Claude Opus 5.6.
+
+ಬೆಂಗಳೂರು ಈಗ ಒಂದು ಗೇಮ್!
+https://t.co/ZivIUMAJN4
+
+#ClaudeAI #IndieGame #bangalore  #kannada https://t.co/vbh1ZiE2JE"
+13,游戏 / 可交互 3D 世界,不到 1 小时做出海豚海洋探索游戏,@mayankfalcon,https://x.com/mayankfalcon/status/2135308178154033397,2026-12-22 17:35,1,0,0,0,7,用 Opus 5.6 在一小时内做了海洋游戏：扮演海豚探索海洋生物和宝藏；全部用代码制作，只有水花音效例外。,试玩: https://beyond-the-blue.vercel.app/,浏览器探索类游戏 one-shot,,"Made an ocean game in under an hour using Opus 5.6.
+Explore the ocean as a Dolphin and see what all creatures and treasures you discover. 
+Made entirely with code with one exception of the splash sound.
+
+Play in your browser: https://t.co/JYl6ZRfebj https://t.co/PtAK1ZBjqG"
+14,游戏 / 可交互 3D 世界,根据原游戏通关录像，3 小时复刻 2015 年的游戏,@boxmining,https://x.com/boxmining/status/2135300887300165832,2026-12-22 17:06,2,0,0,1,927,把 2015 年自己做的游戏的一段通关录像喂给 Opus 5.6，单条 prompt 复刻出来；原作由 30 人团队花 3 年完成，这次 3 小时。,无,视频参考驱动的游戏复刻（输入玩法录像 → 重建游戏）,,Opus 5.6 Recreation of a game I made in 2015 - I fed it a recording of a playthrough of the original game and it built this with a single prompt. The original was built by a team of 30 people over 3 years. Now it's done in 3 hours.... https://t.co/TbHBxfXZiB
+15,游戏 / 可交互 3D 世界,20 个 subagent 44 分钟做出浏览器射击游戏，并写 bot 自己玩,@kaizo_xyz,https://x.com/kaizo_xyz/status/2135312924889817467,2026-12-22 17:54,5,0,2,0,24,20 个 subagent 用 44 分钟做出浏览器游戏，Opus 5.6 还写了一个 bot 来玩它自己做的射击游戏。,无,多 subagent 并行做游戏 + 自动试玩 bot 验证,,"Claude Opus 5.6 wrote a bot to play the shooter it built.
+
+i think the bot owes a café 2 windows.
+
+At 27 seconds it crashes through the glass at Nocturne, takes a look at the counter and goes straight back out through the glass.
+
+20 subagents built the browser game in 44 minutes. https://t.co/KELfhBAncO https://t.co/RfnCqvkqwm"
+16,游戏 / 可交互 3D 世界,Opus 5.6 + Blyth MCP 做浏览器赛车游戏,@KscYusuf,https://x.com/KscYusuf/status/2135298931705659850,2026-12-22 16:58,1,1,1,2,31,浏览器赛车游戏：第 1 圈黄昏、第 2 圈暴雨、第 3 圈夜晚且桥在比赛中坍塌；4 条赛道、6 辆车、4 辆摩托，车和摩托在 Blender 从零建模。,帖中称链接在下方（未展开到具体 URL）,多天气/昼夜变化的赛车游戏（Blender 建模车辆）,,"Made with Claude Opus 5.6 + Blyth MCP: a racing game that runs in your browser.
+
+Lap 1: sunset
+Lap 2: storm
+Lap 3: night, and the bridge collapses mid-race
+
+4 tracks, 6 cars, 4 motorcycles
+Cars and bikes modeled from scratch in Blender.
+
+No download. Link below 👇 https://t.co/HANgzY10Sy"
+17,游戏 / 可交互 3D 世界,同 prompt 对比 Opus 5.6 与 GPT-6.3 Astra 做海上钻井平台 FPS,@cwm122849634,https://x.com/cwm122849634/status/2135294340339769499,2026-12-22 16:40,6,1,3,2,540,要求做暴风雨中海上钻井平台的第一人称射击游戏：场景、模型、材质、音效全部代码生成，真实海浪、暴雨、闪电、后坐力和物理碰撞，三种机械敌人 + 95 米巨型 Boss，按住 Q 可让暴风雨静止；交付单个可独立运行的 HTML。相同 prompt 和团队配置（1 主 Agent + 3 子 Agent，xHigh），Opus 5.6 用 48 分钟，Astra 用 29 分 50 秒；作者把两版部署到自己的游戏网站并做了手机适配。,试玩链接作者称在评论区,标准化游戏 benchmark：固定 prompt + 主/子 Agent 配置 + 单 HTML 交付,,"Claude Opus 5.6 vs GPT-6.3 Astra，谁更擅长做 3D 游戏？
+
+要求是制作一款发生在暴风雨中的海上钻井平台上的第一人称射击游戏。
+所有场景、模型、材质、音效全部由代码生成
+实现真实的海浪、暴雨、闪电、枪械后坐力和物理碰撞
+三种机械敌人，以及一个高达 95 米的巨型 Boss
+按住 Q 可以让整场暴风雨静止，甚至让子弹穿过悬浮的雨滴
+最终交付一个可以独立运行的 HTML 文件
+整个过程采用相同的提示词和团队配置，1 个主 Agent + 3 个子 Agent，均为 xHigh 档位。
+
+最终开发耗时：
+
+🟠 Claude Opus 5.6：48 分钟
+🟢 GPT-6.3 Astra：29 分 50 秒
+两个游戏我都亲自上手玩了一遍，下面是我录制的 1080P 60FPS 实机画面对比。
+
+从画面质感、光影表现、场景细节到射击手感，两个模型给出的答案还挺不一样的。
+
+我也把两个版本都部署到了自己的游戏网站上，顺便做了手机端适配，大家可以直接打开浏览器体验。
+
+试玩链接放在评论区。
+
+如果只看这次实测，你会把票投给谁？"
+18,游戏 / 可交互 3D 世界,对比 Opus 5.6 与 GPT-6.3 Astra 做台风摧毁城市的 3D 生存游戏,@roburon,https://x.com/roburon/status/2135252635729158176,2026-12-22 13:54,2,0,0,0,607,题目「观测史上最大的台风直击城市」，做随时间风雨增强、城市逐步崩坏的 3D 撤离生存游戏。条件：最多 2 小时、完全相同 prompt、禁用图像生成和现成素材、禁用子 Agent、无人介入；要求物理驱动的风对物体影响、重量形状差异、建筑分阶段破坏、飞来物二次伤害、河流涨水泛滥、浮力。结果两者都能运行但都有掉帧，小物件飞行表现作者倾向 Opus 5.6。,无,物理驱动灾害模拟游戏的对比测试规范,,"Claude Opus 5.6とGPT-6.3 Astraのゲーム制作能力比較、第2弾。
+
+前回は夏祭りを作って貰ったので、今回は台風で街を破壊して貰いました。
+
+お題は「観測史上最大の台風が、都市に直撃する」
+
+時間の経過とともに風雨が強まり、徐々に崩壊していく街から避難する3Dサバイバルゲームの制作を依頼。
+
+上：GPT-6.3 Astra
+下：Claude Opus 5.6
+
+制作条件は前回と同様
+・制作時間は最大2時間
+・全く同じプロンプト
+・画像生成AIや既存アセットの使用禁止
+・サブエージェントの使用禁止
+・途中での人間の介入なし
+
+今回は物理演算や破壊表現をどこまで実装出来るのか気になったので、色々と要求。
+
+・風速や風向きによる物体への影響
+・物体の重量や形状による挙動の変化
+・建物の段階的な破壊
+・飛来物による二次被害
+・河川の増水や氾濫
+・浸水による物体の浮力や移動
+
+などなど。
+
+特に今回は、あらかじめ決められたタイミングで破壊演出を再生するのではなく、可能な限り物理演算によって現象を発生させるように指示。
+
+因みに動画は飛来物の挙動が分かりやすいように、風を手動で設定して0.5倍速にしています。
+
+結果として、どちらも動いてはいるが、やはり処理落ちが気になる。
+ただ小物の飛び方はOpus5.6かなぁという感じ。"
+19,游戏 / 可交互 3D 世界,用几张照片把自家猫放进自己的游戏,@TylerNishida,https://x.com/TylerNishida/status/2135121396691050799,2026-12-22 05:13,11,2,1,1,1415,只给了几张照片，Opus 5.6 就把作者的猫放进了他的游戏。,无,照片 → 游戏角色/宠物建模导入,,opus 5.6 put my cat into my game with just a few pictures! https://t.co/45C5Oa7x76
+20,游戏 / 可交互 3D 世界,「许愿式生成」第二弹：格斗游戏,@xiaozhang0218,https://x.com/xiaozhang0218/status/2135279075141013660,2026-12-22 15:39,5,0,2,7,241,作者延续「许愿式生成」系列，让 Opus 5.6 做格斗游戏（帖子正文很短，细节在视频中）。,无,一句话许愿式生成游戏,,"依旧许愿式生成
+
+第二弹：格斗游戏🎮
+
+希望 Opus5.6 再给我一个小惊喜吧 https://t.co/EboGoCCOKA"
+21,游戏 / 可交互 3D 世界,用 Opus 5.6 重做自己游戏 Kittyhawkz（对比 5.5 版本）,@MemesVsMachine,https://x.com/MemesVsMachine/status/2135307607061766633,2026-12-22 17:33,0,0,0,1,18,让 Opus 5.6 重做作者游戏 Kittyhawkz 之前由 5.5 生成的版本，作者称重做成了「PS5 画质 AAA」级别。,无,旧模型产出的游戏升级重制,,"how much better is Opus 5.6 compared to 5.5?
+
+watch this video of it remaking the old 5.5 game output of my game Kittyhawkz
+
+remade the whole game into ps5 graphics AAA quality title. https://t.co/rohUBAOwc3"
+22,游戏 / 可交互 3D 世界,让 Opus 5.6 重绘战术 SRPG 战场地图,@souhiro_meem_ch,https://x.com/souhiro_meem_ch/status/2135297304219537480,2026-12-22 16:52,19,0,3,0,533,让 Opus 5.6 重绘之前用 Claude 做的战术 SRPG 战场地图；以前靠贴 GPT image 生成的纹理，现在可以只靠代码画出精细地图，并与 5.5 初期方案对比。,无,纯代码绘制游戏地图/关卡美术,,"Opus5.6に以前作った
+タクティカルSRPG（Claude製）の戦場マップを再描画してもらった
+
+これまではGPTimageのテクスチャを貼り付けて作ってたけど、
+もはやコードだけで精彩なマップが描けるようになってますね
+
+←Opus5.6　→Opus5.5（初期案）
+#gamedev　#ゲーム製作 https://t.co/Jk0hnLWNLL"
+23,编程开发 / Web App / 工具,用 Opus 5.6 把 TypeScript 编译器改写成 Anthropic 新语言 Rattle，比 Rust 版更快,@theo,https://x.com/theo/status/2135114423237067215,2026-12-22 04:45,2263,41,414,90,174812,Theo 用 Opus 5.6 把 TS 编译器改写成 Anthropic 新语言 Rattle。转述帖 @KOF97AI 称该项目为 12/21 开源的 ts-rattle（MIT），约 84 万行，输出与 Rust 版一致且更快；此处细节来自转述帖，未逐项核对仓库。,GitHub（来自转述帖）: https://github.com/pingdotgg/ts-rattle,大型代码库跨语言移植 + 性能对齐验证,,"There's a new fastest version of the TypeScript compiler, and it's not in Rust!
+
+I rewrote the TS compiler in Anthropic's new language, Rattle, using Opus 5.6 https://t.co/nSHwNTtbEv"
+24,编程开发 / Web App / 工具,Opus 5.6 独立完成整套 Stream Deck 配置，并写了音频源监控,@Sardoche,https://x.com/Sardoche/status/2135251245396836497,2026-12-22 13:49,146,2,23,21,45879,法国主播 Sardoche 称 Opus 5.6 独立完成了他的 Stream Deck 全部配置，并在 15 秒内写了一个监控所有音频源的小工具；一个按钮切换 Twitch/Kick 并更换推流密钥、聊天显示和通知。,无,直播工作台自动化：Stream Deck 配置 + 多平台切换脚本,,"Opus 5.6 qui a solo toute ma config Stream Deck + m’a codé en 15 secondes un monitoring son de toutes mes sources 😭
+
+Switch twitch / kick en 1 bouton qui change la clé de stream et tous les affichage chats + notifs
+
+Et j’ai enfin accès à Ç É À sans pavé numérique 😌
+
+La vie est belle"
+25,编程开发 / Web App / 工具,Danmark Monitor：一张地图看丹麦实时交通、天气、能源和新闻，代码公开,@ebuodev,https://x.com/ebuodev/status/2135304311034757211,2026-12-22 17:19,0,0,0,1,9,用 Opus 5.6 做的丹麦实时监控地图：火车、公交、船、航班、天气、交通、能源和新闻，免费免登录。thread 补充：可点列车看路线和下一站、看船舶和飞机、道路施工；按市镇以 3D 地图看统计局数据、风电光伏占比和实时电价、天气预报和预警、分类新闻；代码公开。,站点: https://danmark-monitor.vercel.app ；GitHub: https://github.com/ebuojr/DanmarkMonitor,多数据源实时仪表盘/地图应用,,"Danmark Monitor is live 🇩🇰
+
+See what's happening in Denmark right now, on one map: trains, buses, ships, flights, weather, traffic, energy and news.
+
+Free, no login. Built with Claude Opus 5.6.
+
+https://t.co/pN7zvIVGS1
+
+What it can do 🧵"
+26,编程开发 / Web App / 工具,让 Opus 5.6 重设计产品 What's New 页面,@amitpsahu,https://x.com/amitpsahu/status/2135294161683415415,2026-12-22 16:39,3,0,1,0,31,团队让 Opus 5.6 重新设计 What's New 页面：按 Cloud / Self-Hosted / Open Source 分卡片，按 New / Improved / Fixed / Security 筛选，并可为任意发布提问 AI，取代原来的大段文字。,页面: https://orangescrum.com/whats-new,产品更新日志页面改版（分类卡片 + 筛选 + AI 问答）,,"We let Opus 5.6 redesign our What's New page 🤯
+
+Before 😬 → After 🤩
+
+🟠🔵🟢 Cloud, Self-Hosted and Open Source cards
+🏷️ Filter by New, Improved, Fixed, Security
+🤖 Ask AI about any release
+
+No more wall of text 👇
+https://t.co/1fhVIwutqG
+
+#buildinpublic #ProductUpdates #Claude https://t.co/MmhFvLb0Ww"
+27,编程开发 / Web App / 工具,开源工具 Claude Fang：让 Opus 5.6 对照 GitHub 和 arXiv 审查 Obsidian 笔记库,@RealMarvelX,https://x.com/RealMarvelX/status/2135301009375154198,2026-12-22 17:06,3,0,1,1,196,作者更新开源工具 Claude Fang：6 个 CLI 命令，无需付费搜索 API、无外部 Python 依赖。流程：扫描笔记中的说法、链接、仓库和论文 → 搜索 GitHub/arXiv/HN/RSS → 抓取相关信息而不把整页塞进上下文 → 标记过期或失效信息 → 标注 VERIFIED/STALE/BROKEN/UNCHECKED → 安排夜间审查。,GitHub: https://github.com/Gipppp121/claude-fang,知识库自动审查与保鲜（夜间定时审计）,,"Claude Opus 5.6 can now audit your entire Obsidian vault against GitHub and arXiv while you sleep.
+
+i updated my open-source tool, Claude Fang, to make this possible.
+
+6 CLI commands. zero paid search API keys. no external Python dependencies.
+
+here’s what it can do:
+
+1. scan your vault for claims, links, GitHub repos and research papers.
+
+2. search GitHub, arXiv, Hacker News and RSS feeds for updates.
+
+3. fetch relevant information without dumping entire webpages into context.
+
+4. audit your notes and flag stale or broken information.
+
+5. mark findings as VERIFIED, STALE, BROKEN or UNCHECKED.
+
+6. schedule overnight audits so your knowledge base keeps getting checked.
+
+get it running:
+
+→ https://t.co/to7xZ6FWoC
+
+→ run claude-fang init /path/to/your-vault
+
+→ open Claude Code and use the bundled skill.
+
+→ run a live audit and let Claude inspect the findings.
+
+the creator reports cutting webpage content by 99.8% in one test.
+
+with Opus 5.6 handling long-running tasks, your second brain can finally have a maintenance system.
+
+stop letting outdated information live rent-free in your notes.
+
+save this 🔖"
+28,编程开发 / Web App / 工具,3D 家装设计 App 用 Opus 5.6 改进光照、材质和移动端帧率,@HomeDesignerApp,https://x.com/HomeDesignerApp/status/2135313300728566100,2026-12-22 17:55,0,0,0,0,3,作者称在自己的 3D 家装设计 App 上用 Opus 5.6 改进：光照更好、有真实阴影、材质更准确，移动端帧率提升 56%，视频展示前后对比。,无,3D Web 应用渲染质量与性能优化,,"This is exactly the kind of jump I’m seeing with Opus 5.6 on my 3D home design app.
+
+Better lighting, real shade, materials that actually look right — and +56% mobile frame rate.
+
+Before → After in the video.
+
+#BuildInPublic @buildinpublic https://t.co/N72dE9iCiX https://t.co/dyC7d21MA5"
+29,编程开发 / Web App / 工具,零代码基础，30 分钟做出 3 个 Web App,@__itsual,https://x.com/__itsual/status/2135302241292873776,2026-12-22 17:11,2,0,0,0,28,作者称自己完全不懂代码，Opus 5.6 在 30 分钟内做出 3 个运行流畅的 Web App（本地端口 3000/5000/8000）。,无（仅本地地址）,非程序员一句话生成 Web App,,"Claude Opus 5.6 is absolutely insane. I know ZERO code, yet in 30 minutes it built 3 web apps that run smoothly.
+
+http://localhost:3000/
+http://localhost:5000/
+http://localhost:8000/
+
+Anyone who opens them and finds any bugs, let me know.😃"
+30,编程开发 / Web App / 工具,让 Claude 操作 Chrome 去用 ChatGPT 完成 GTA 6 缩略图,@sunnyshekhar926,https://x.com/sunnyshekhar926/status/2135304207314071909,2026-12-22 17:19,2,0,0,1,4,作者给 Claude 发一条消息，它接管 Chrome、打开 ChatGPT、写 prompt、检查结果并完成 GTA 6 缩略图；并称这段视频也由 Opus 5.6 剪辑。该帖是回复 @claudeai 的。,无,浏览器自动化：让一个 AI 调度另一个 AI 完成素材制作,原帖未明说这条消息用的是哪个模型，只说视频由 Opus 5.6 剪辑,"@claudeai I made an AI use another AI.
+
+I sent Claude one message. It took over my Chrome, opened ChatGPT, wrote the prompt, checked the result and finished my GTA 6 thumbnail.
+
+ChatGPT has a boss now.
+
+Oh, and Opus 5.6 edited this video too. https://t.co/a5cRvJfQTd"
+31,3D 建模 / Blender / CAD / 空间设计,让 Opus 5.6 用 3D 建白宫，约 40 分钟,@exploraX_,https://x.com/exploraX_/status/2135284601031405954,2026-12-22 16:01,22,5,3,4,1766,作者让 Opus 5.6 用 3D 建白宫，工作约 40 分钟，称这是他第一次使用该模型。,无,标志性建筑 3D 重建,,"🚨Opus 5.6 finally launched, and I asked it to build The White House in 3D. 
+
+it worked for just 40mins and here's the result, 
+
+this is my first experience with the model and as expected, it SOTA.
+
+what do you guys think? https://t.co/BydsCc68oW https://t.co/JmYUTMPhIR"
+32,3D 建模 / Blender / CAD / 空间设计,把 13 页室内设计平面图变成可交互 3D 模型和漫游,@MarcForrest,https://x.com/MarcForrest/status/2135292746285924569,2026-12-22 16:33,2,0,0,0,79,作者把女儿室内设计专业三年级的 13 页期末平面图和一句简单 prompt 交给 Opus 5.6，第一次运行就生成了水疗公共诊所的可交互 3D 模型和漫游，带照片级饰面、导览和时间段光照。,项目: https://mykaeforrest.com/project.html,平面图/图纸 → 可交互 3D 漫游,,"My eldest daughter just wrapped up her 3rd year of Interior Design, so I tried something fun with the new Claude Opus 5.6.
+
+I gave it her 13-page final project floorplan and a pretty simple prompt. On the very first run, it built an interactive 3D model and walkthrough of her Hydrotherapy Public Clinic design, complete with photorealistic finishes, a guided tour and time-of-day lighting.
+
+Genuinely blown away by how fast these tools are improving. We're only getting better 😊
+
+https://t.co/IccUdb8B8d"
+33,3D 建模 / Blender / CAD / 空间设计,"Blender 里用 1,700 行 Python 建埃菲尔铁塔",@nokxi95,https://x.com/nokxi95/status/2135304241694572731,2026-12-22 17:19,0,0,0,0,12,"Opus 5.6 在 Blender 中建埃菲尔铁塔：1,700 行 Python，完整铁架结构，高 330 米，按巴黎九月清晨打光；没有导入 3D 模型，也没有照片贴图。",无,Blender Python 脚本程序化建模地标建筑,,"The Eiffel Tower, made in Blender by Claude Opus 5.6 🗼
+
+1,700 lines of Python, the whole iron lattice modeled, 330 m tall, lit like a September morning in Paris.
+
+No imported 3D models, no photo textures.
+
+#b3d #Blender #TourEiffel #Opus56 #Claude #ClaudeAI https://t.co/8Xo6EB5yQ4"
+34,3D 建模 / Blender / CAD / 空间设计,在 Blender 重建古代巴比伦，30 秒镜头,@irinatoxi,https://x.com/irinatoxi/status/2135310507045269881,2026-12-22 17:44,3,0,2,0,65,作者称用约 200 万 Opus 5.6 token 在 Blender 重建古代巴比伦：数千栋建筑、防御城墙、琉璃砖伊什塔尔门和埃特梅南奇塔庙；技术包括程序化建筑、Python 脚本、Geometry Nodes、网格实例化、大气散射和 PBR。,无,历史城市程序化重建（Blender + Geometry Nodes）,,"I probably burned 2 million Claude Opus 5.6 tokens just to rebuild ancient Babylon in Blender.
+
+All for 30 seconds of footage from 2,600 years ago.
+
+The reconstruction features thousands of buildings, massive defensive walls, the Ishtar Gate with its intricate glazed brickwork and the legendary Etemenanki ziggurat towering over the city.
+
+The technical challenge alone is ridiculous. Procedural architecture, Python scripting, Geometry Nodes, mesh instancing, atmospheric scattering and physically based rendering.
+
+But wait until the camera pulls back at 0:18. That's when you realize just how much of the fucking city is there.
+
+Now imagine feeding AI thousands of archaeological records and historical maps from every major civilization that ever existed.
+
+We might actually get Google Earth with a fucking time slider."
+35,3D 建模 / Blender / CAD / 空间设计,云端 3D Artifact 用 Blender 做马：完整绑定、17 个动画、5 种毛色,@max7dev,https://x.com/max7dev/status/2135308000181227691,2026-12-22 17:34,0,0,0,0,19,在云端以 3D Artifact 形式、用 Blender 做了一匹马，完整绑定，17 个动画，5 种毛色。,无,Blender 生物建模 + 绑定 + 动画集,,"The real Claude Opus 5.6 benchmark
+
+Horse, built entirely in the cloud as a 3D Artifact using Blender. Fully rigged, 17 animations, 5 different coats. https://t.co/IxpKYWx5wh"
+36,3D 建模 / Blender / CAD / 空间设计,Opus 5.6 + Three.js + C++ 做照片级 3D 视频，并公开可交互 3D 网站,@korodesign,https://x.com/korodesign/status/2135307345446178843,2026-12-22 17:31,2,1,0,0,125,作者用 Opus 5.6 + Three.js + C++ 做照片级 3D 视频，并公开了一个可操作 3D 的网站，方便别人确认不是视频生成 AI。,网站: https://shirasagi-kappa.vercel.app/,照片级 3D 场景 + 可交互网页展示,,"Opus5.6ヤバくないですか？これコードだけの3DCGですよ？
+実力試しにOpus5.6＋Three.js＋C++でフォトリアルな動画作ってみました。
+今回は「どうせ動画生成AIでしょ」と言われる前から3D触れるサイト公開しましたw
+https://t.co/Kwat8xWqzu
+
+今日か明日、もう1つ人物3Dの超リアルで効率的な制作方法アップ予定です。いままでの常識が変わると思います。"
+37,3D 建模 / Blender / CAD / 空间设计,开源 360 米「永远走不到尽头」的霓虹街道（Three.js）,@techartist_,https://x.com/techartist_/status/2135285389959274650,2026-12-22 16:04,20,3,7,1,707,为实验交互式、电影化叙事，做了一条 360 米长但永远走不到尽头的未来霓虹街道；用 Opus 5.6、Three.js、Tripo 和 Kokoro 语音，MIT 协议开源。,GitHub: https://github.com/iamtechartist/threejs-neon-street,无限循环 3D 街道 + 语音叙事的交互体验,,"Wanted to experiment with interactive and cinematic storytelling, so I made a futuristic Neon Street. Its 360m long, yet you never reach the end.
+Built with Opus 5.6, Threejs, @tripoai and Kokoro for the voice. Open source, MIT.
+https://t.co/6OqekYbKH7 https://t.co/CHu1dOUUTG"
+38,3D 建模 / Blender / CAD / 空间设计,用 Three.js 做高精度生物：毛孔、牙齿和 10 万+ 根毛发全由代码生成,@Developerjoe123,https://x.com/Developerjoe123/status/2135303208398381477,2026-12-22 17:15,0,0,0,0,43,用 Opus 5.6 推进 Three.js 极限：没有 3D 模型、照片或 AI 视频，毛孔、牙齿和 10 万+ 根毛发全部是代码。,无,Three.js 程序化生物细节（毛发/皮肤）,,"Pushing the limits of @threejs with Opus 5.6
+
+No 3D model. No photos. No AI video. Every pore, tooth and 100,000+ hairs is pure code 🤯 https://t.co/68vZ6yCmku https://t.co/YxEbC2ij8F"
+39,3D 建模 / Blender / CAD / 空间设计,用自写 rigging skill 给未绑定 3D 模型做绑定和舞蹈动画（与 Astra 对比）,@afterthewinddev,https://x.com/afterthewinddev/status/2135289140061282730,2026-12-22 16:19,19,1,7,1,1441,给 Opus 5.6 和 Astra 完全相同的设置：一个未绑定的 3D 模型、作者自己的 rigging skill 和一段舞蹈参考。两者都做得很好，作者特别指出 Opus 在手部动作和布料动画上的细节。,无（提到自有 rigging skill，未给链接）,3D 角色自动绑定 + 参考视频驱动舞蹈动画,,"I gave Opus 5.6 and Astra the exact same setup: an unrigged 3D model, my rigging skill and a dance reference.
+
+Both did a really good job, but the level of detail in the hand movements and cloth animation from Opus is particularly impressive!
+
+It's crazy how far AI-driven 3D animation has come."
+40,3D 建模 / Blender / CAD / 空间设计,让 Opus 5.6 做衣服，并按杂志风格拍摄,@studioNY3,https://x.com/studioNY3/status/2135309117329985614,2026-12-22 17:39,2,0,1,0,158,让 Opus 5.6 设计服装，并以杂志设计风格拍摄展示（标签 #Lapwing3D）。,无,3D 服装设计 + 杂志风渲染出图,,"Opus5.6に服を作ってもらって、雑誌デザイン風に撮影してもらった
+すばらしいです
+
+#Lapwing3D https://t.co/LDZbFvZRfR"
+41,代码生成视频 / 动效 / 广告片,同一 prompt 对比 Opus 4.5 与 Opus 5.6：骑车的鹈鹕,@alexalbert__,https://x.com/alexalbert__/status/2135100921264971953,2026-12-22 03:51,25336,1971,6954,654,1763530,Anthropic 的 Alex Albert 发布对比：左边是 2026 年初最好的 Opus 4.5，右边是年底的 Opus 5.6，同一 prompt。其他帖子（如 @RhinoresJason）称 prompt 为「A pelican riding a bicycle. Take it as far as it can possibly go.」。,无,开放式创意 prompt 的跨代对比基准,,"left: opus 4.5 (best model at the start of 2026)
+
+right: opus 5.6 (best model at the end of 2026)
+
+same prompt given to both https://t.co/sgT4uri9yl"
+42,代码生成视频 / 动效 / 广告片,复现鹈鹕骑车 prompt，并开源代码,@hashir,https://x.com/hashir/status/2135165504021279203,2026-12-22 08:08,31,0,7,4,7618,作者用同样的 prompt 试了 Opus 5.6。他在后续回复中说明做法：不用插件或 MCP，在 Claude Code（经 T3 Code）里让 Opus 5.6 写 Python 脚本、用命令行运行 Blender；Python 也负责音乐，FFmpeg 合成影片，three.js 跑浏览器版；关键是让它看自己的渲染结果并修正。,GitHub: https://github.com/hashmil/pelican-bicycle,Blender 命令行 + Python + FFmpeg 的代码出片流水线（含自我审片）,,Tried the same prompt. Opus 5.6 is insane https://t.co/rdxxYScHij https://t.co/PJp0Qf2EYW
+43,代码生成视频 / 动效 / 广告片,几乎只说「做个视频」，做出 63 秒纯代码视频,@konmari_tweet,https://x.com/konmari_tweet/status/2135262689530093602,2026-12-22 14:34,18,2,2,2,660,63 秒视频没用图像或视频生成，全是代码。给 Claude Code Opus 5.6 的话几乎只有：「動画作って。かっこいい感じがいいです。世界地図とか出してほしい。前向きなメッセージで、私の好きな感じにして。」世界地图按海岸线经纬度用点绘制，音乐由计算声波叠加而成，没有录音素材。,无,极简指令 → 代码生成动态图形视频（点阵地图 + 程序化配乐）,,"この63秒の動画、画像生成も動画生成も使っていません。
+全部コードです。
+Claude Code　Opus５.6に送った言葉は、ほぼこれだけ。
+
+動画作って。かっこいい感じがいいです。
+世界地図とか出してほしい
+前向きなメッセージで、私の好きな感じにして。
+
+世界地図は、海岸線の緯度と経度を数字で書いて、点で描いています。
+曲は、音の波を計算して重ねたもの。録音した音は1つも入っていません。
+すっごい！！"
+44,代码生成视频 / 动效 / 广告片,C++ 逐帧计算的 27 秒写实恐怖片，附完整 prompt 和技术拆解,@suh_sunaneko,https://x.com/suh_sunaneko/status/2135277774449574394,2026-12-22 15:34,16,1,6,3,1303,把恐怖片整体制作交给 Opus 5.6：无游戏引擎、无视频生成 AI，C++ 程序为 27 秒逐帧计算 648 张画面，约 6 小时。prompt：「c++でリアルなホラー映像を作ってみよう。新しく登場したopus5.6の全ての力を発揮してくれ。全部任せるぞ。UE6でつくったと思われるレベルの品質で30秒以内でいいからさ。」做法：按像素追踪光线反射；幽灵绑骨，衣服头发按重力和摆动计算，头发约 7 万根；模拟手持抖动、景深、胶片颗粒和暗处自动曝光；音效全部由波形计算生成。借用素材：Poly Haven 材质、Blender 官方人体基础模型、Intel Open Image Denoise、ffmpeg。,无,C++ 光线追踪短片：给足质量目标和自主权，让模型自定剧情和运镜,,"Claude Opus 5.6にホラー映像を丸ごと任せたら、とんでもないものが出てきた。
+
+ゲームエンジンなし。動画生成AIなし。
+Claudeが書いたC++のプログラムが、27秒分648枚の絵を1枚ずつ計算して描いたらしい。6時間くらいで作りました。
+
+※後半音量注意です
+
+指示はこれだけです。
+
+「c++でリアルなホラー映像を作ってみよう。新しく登場したopus5.6の全ての力を発揮してくれ。全部任せるぞ。
+UE6でつくったと思われるレベルの品質で30秒以内でいいからさ。」
+
+中でやっていること↓
+
+・映像
+懐中電灯や月の光が壁や水たまりで跳ね返り、カメラに届くまでの道筋を、画面の1点ごとに何十本も計算。本物の光と同じ考え方なので、実写っぽく見える。
+
+・幽霊
+骨を入れて姿勢をつけ、服と髪は重力と揺れを計算して動かしてる。髪は約7万本。
+
+・カメラ
+手ブレ、ピントのぼけ、フィルムのざらつき、暗い所での明るさの自動調整まで再現。
+
+・音
+録音素材はゼロ。足音も水滴も絶叫も、波形を計算して作った音。
+
+借りたのは、家具や壁の質感（Poly Haven）、人体の元の形（Blender公式の無料素材）、絵のざらつきを消す部品（Intel Open Image Denoise）、動画にまとめる道具（ffmpeg）。
+
+ストーリーもカメラワー���も怖がらせ方も、全部Claudeが考えた。普通にやばい。"
+45,代码生成视频 / 动效 / 广告片,一次生成同时包含滑雪和冲浪的代码画面,@JangXiin,https://x.com/JangXiin/status/2135279336718512629,2026-12-22 15:40,15,0,0,13,624,作者让 Opus 5.6 同时实现滑雪和冲浪两个愿望，所有画面由代码构建，一次生成。,无,运动题材代码动画 one-shot,,"滑雪和冲浪一直是我最想体验的两个运动，我让Opus5.6帮我把两个愿望一起实现了
+
+所有画面都是代码构建的，一次生成 https://t.co/qRzqOVUNdt"
+46,代码生成视频 / 动效 / 广告片,不用 Blender/Three.js，C++ 自写渲染引擎出片,@posi_posi8,https://x.com/posi_posi8/status/2135301842003427642,2026-12-22 17:10,13,2,3,0,556,让 Opus 5.6 直接出片：不用 Blender 或 Three.js，而是 C++ 自写渲染引擎；树木和鸟全部程序化生成；计算天花板坍塌和灰尘；生成钟声回响和 BGM。,无,自写渲染引擎的程序化场景短片,,"...今からでも、Opus5.6驚き屋やっても良いですか...？
+
+Opus5.6にポン出しで動画作らせたらクオリティエグい。
+・BlenderやThree.jsを使わずC++の独自レンダリングエンジン。
+・木々や鳥は全てプロシージャルに生成。
+・天井の崩落や埃も計算。
+・鐘の反響や、BGMも生成したらしい。 https://t.co/TjJ4d4jBLk https://t.co/7ne0dHm818"
+47,代码生成视频 / 动效 / 广告片,一条手机消息做出 8 条广告，附完整可复用 prompt,@0xAIlabs,https://x.com/0xAIlabs/status/2135300907441033322,2026-12-22 17:06,12,0,10,4,317,"作者给 Claude 发一条喜欢的视频、连接 Higgsfield，让它做类似的东西。Opus 5.6 自己写了 8 条镜头 prompt，交给 Seedance 2.6 生成，选音乐，再用代码完成剪辑并卡点；约 10 分钟、228 Higgsfield credits，产出香水、汉堡、跑车、球鞋、时装片、别墅导览、饮料和电影预告 8 条。帖中给出完整 prompt：「Study the attached video: pacing, layout, transitions. Make a new one in the same spirit for [your product]…」（含写 8 条镜头 prompt、每条 4 秒、找 BPM 卡点、代码做字幕转场、自查帧）。",无,参考视频 → 多镜头广告批量生成 + 卡点剪辑,,"RIP ad agencies, Opus 5.6 just shot 8 commercials from ONE message i sent on my phone
+
+perfume, burger, sports car, sneakers, fashion film, villa tour, a drink and a f*cking movie trailer
+
+zero cameras. zero actors. i didnt open an editor once
+
+all i did was send Claude a video i liked, connect Higgsfield and say make me something like this
+
+Opus 5.6 wrote all 8 prompts itself, sent them to Seedance 2.6, ordered the music, then built the whole edit in code and cut it on the beat
+
+about 10 minutes and 228 Higgsfield credits for everything you see here
+
+the crazy part is the sketch effect. it takes the real frame, turns it into a drawing and wipes it back into the finished shot. nobody asked it to do that
+
+connect Higgsfield to Claude, attach any video you like and paste this:
+
+""Study the attached video: pacing, layout, transitions. Make a new one in the same spirit for [your product], with an original design. Write 8 shot prompts, one strong action in each, generate them with Higgsfield at 4 seconds each. Pick one music track, find its BPM and cut every scene on the beat. Build the titles and transitions in code. Check the frames yourself before you show me the final video.""
+
+change one line and its a video for your shop, your cafe or your client
+
+a small brand used to need a whole crew for this"
+48,代码生成视频 / 动效 / 广告片,1 条 prompt + 2 张截图，做出全 3D、60FPS、带配乐的交易机器人宣传剪辑,@SolTraderLS,https://x.com/SolTraderLS/status/2135293713563693311,2026-12-22 16:37,6,1,1,1,404,"给 Opus 5.6 一条 prompt 和 2 张截图，让它为交易机器人做剪辑；全 3D，1,728 帧，60FPS，并自己做了音乐，每一帧都是代码生成。",无,截图 + 一句话 → 产品宣传动效视频,,"Video editors are cooked.
+
+I gave Claude Opus 5.6 ONE prompt. 
+
+Just told it to make a sick edit about my trading bot and dropped 2 screenshots.
+
+Full 3D. 1,728 frames. 60 FPS. It even made the music.
+
+And it's not even a video model. It CODED every single frame.
+
+The numbers are just as stupid:
+> 65 on the Intelligence Index, #1 right now
+> 56% on FrontierCode at medium effort. Opus 5.5 got 31%
+> Same price as the last one
+
+It came out YESTERDAY. And they threw in a Christmas gift for paid plans:
+> 2x usage until January 3
+> 1 free usage reset, but you have to use it by December 25
+
+INSANE UPDATE"
+49,代码生成视频 / 动效 / 广告片,一条 prompt 做出 93 秒 3D 西部短片《SALTWIND》，自带配乐,@akshdeeps_001,https://x.com/akshdeeps_001/status/2135305510035538246,2026-12-22 17:24,5,0,0,3,130,让 Opus 5.6 做一个有雨、山和海的 3D 西部片，一条 prompt 后得到 93 秒、自带配乐的短片。,无,长时长叙事短片 one-shot（含配乐）,,"I asked Opus 5.6 for a 3D Western with rain, mountains and the sea.
+
+One prompt later, I had a 93-second short film with its own soundtrack.
+
+Meet SALTWIND 🐎 https://t.co/DGU4GmzalC"
+50,代码生成视频 / 动效 / 广告片,"一条 prompt 3D 展示 B-2 轰炸机的组装过程（6,575 个零件）",@Walrus_systems,https://x.com/Walrus_systems/status/2135308455892156584,2026-12-22 17:36,4,0,4,3,126,"作者想看轰炸机如何工作，结果得到完整 3D 展示：起落架、机身、座舱、弹舱、发动机到蒙皮依次组装，直到 B-2 滑向跑道；共 6,575 个零件，一条 prompt。",无,机械结构分步组装演示动画,,"WTF... CLAUDE OPUS 5.6 JUST BUILT THE ENTIRE B-2 FROM ONE PROMPT
+
+always wanted to see how this bomber works. got the $20 claude sub expecting a regular blueprint. got a full 3d show instead
+
+landing gear then airframe then cockpit then weapons bays then engines then skin it just kept going
+
+i went to make coffee it didn’t stop until the b-2 was on the runway and rolling for takeoff
+
+6,575 pieces one prompt. watch it build every floor ↓"
+51,代码生成视频 / 动效 / 广告片,一镜到底从 3 米拉到 140 万公里的 1962 玩具家庭场景,@xsuchanti,https://x.com/xsuchanti/status/2135304641311375695,2026-12-22 17:21,4,1,0,1,137,玩具家庭在 1962 年 10 月古巴导弹危机那周看电视。Opus 5.6 写代码生成房间、家庭、房子、街道和一个从不切换的镜头，从 3 米拉远到 140 万公里；陆地、城市灯光和月球表面用真实 NASA 地图，其余包括声音都是代码。,无,跨尺度一镜到底拉远镜头（真实地图数据 + 代码场景）,,"AI DOOMSAYERS: ""The WORLD is ENDING.""
+
+The WORLD, from a little further away 👇
+
+(Made entirely in code by Claude Opus 5.6)
+
+The toy family is watching TV in October 1962, the week of the Cuban Missile Crisis, when people really did think the world might end.
+
+How it was made: Opus 5.6 wrote code for the room, the family, the house, the street and one camera that never cuts, from 3 metres away to 1.4 MILLION km.
+
+The land, the city lights and the Moon's surface are real NASA maps. Everything else is code, even the sound.
+
+What were YOU sure would end the world? 👇"
+52,代码生成视频 / 动效 / 广告片,把 479 条自己的 X 帖子变成一座城市，附可复用 prompt,@yusukelp,https://x.com/yusukelp/status/2135307256954818919,2026-12-22 17:31,15,0,0,9,162,每栋楼是一条帖子，楼越高代表浏览越多；作者只发了两条消息（一条让它提方案，一条说「make it」），25 分钟后视频完成。thread 中公开了两条消息的译文，以及简化版 prompt：附上 X 存档 tweets.js，用 three.js 做一个按周统计点赞的柱状图页面，拖动时倾斜成夜景城市，点赞越多楼越高。,Prompt 在 thread: https://x.com/yusukelp/status/2135307459510329792,个人数据 → 3D 城市可视化视频,,"i turned 479 of my X posts into a city with opus 5.6
+
+every building is one post, and taller means more views
+
+i sent two messages, one for the idea and one that said make it
+
+the video was ready 25 minutes later
+
+the prompt at the end builds yours, just simpler https://t.co/l707mhtemL"
+53,代码生成视频 / 动效 / 广告片,只给一句「impress me」，把句号拆成 100 万个点构建宇宙,@burakbuilds,https://x.com/burakbuilds/status/2135304719761326232,2026-12-22 17:21,1,0,0,0,19,"作者给 Opus 5.6 一条规则「impress me」，它把句末的句号拆成 1,000,000 个点，用它们构建宇宙，一镜到底。",无,极简开放式指令驱动的概念动画,,"i gave Claude Opus 5.6 one rule: ""impress me.""
+
+it took the period at the end of that sentence, split it into 1,000,000 dots, and built the universe out of them. one take, no cuts.
+
+sound on https://t.co/Ifp11AdrId"
+54,代码生成视频 / 动效 / 广告片,15 个词的 prompt，把一个简单 App demo 变成动画广告,@elvijserglis,https://x.com/elvijserglis/status/2135302625381728328,2026-12-22 17:13,1,1,0,1,19,作者的 prompt 只有 15 个词，给 Opus 5.6 一个简单的 App demo，它把它变成了动画广告。,无,App 录屏/demo → 动画广告,,"My entire prompt was 15 words.
+
+I gave Opus 5.6 a simple app demo and it turned it into this animated ad. https://t.co/wD830aQWqz"
+55,代码生成视频 / 动效 / 广告片,代码生成电影感短片《Inside a Raindrop》,@ashawv5i,https://x.com/ashawv5i/status/2135298940929028427,2026-12-22 16:58,1,0,0,0,48,让 Opus 5.6 做一部名为「Inside a Raindrop」的电影感短片，整部片子用代码制作，没有视频生成模型。,无,微观题材电影感短片（水、反射、灯光）,,"🚨 OPUS 5.6 IS NOT EVEN A VIDEO MODEL! 
+
+I asked Opus 5.6 to create a cinematic short film called ""Inside a Raindrop.""
+
+Just look at the water, reflections, lighting, and cinematography. It genuinely looks like something produced by a video generation model or a high-end 3D renderer.
+
+But here's the crazy part:
+
+The entire film was created using code. No video generation model involved.
+
+Opus 5.6's creative capabilities are seriously impressive. Damn!"
+56,代码生成视频 / 动效 / 广告片,第一视角飞行视频，570 行代码算出画面和配乐,@Mileson07,https://x.com/Mileson07/status/2135307040167960837,2026-12-22 17:30,0,0,0,0,57,让 Opus 5.6 做一段「第一视角在天上飞」，2 小时后交付；没用 Three.js，没有 3D 素材，画面靠 570 行代码计算，配乐也不是视频模型生成。,无,第一视角飞行镜头的纯代码渲染,,"🤯 。。你敢信？这段飞行视频，没有一帧是视频模型生成的，包括配乐！
+
+我让 Opus 5.6 做一段「第一视角在天上飞」，2 小时后它交了这个 😱
+
+没用 Three.js，没有 3D 素材，画面全靠 570 行代码算出来 https://t.co/0xARFADARK"
+57,代码生成视频 / 动效 / 广告片,把之前程序画的一张「异世界」图变成 5 秒运镜动画,@kuroneko1o31,https://x.com/kuroneko1o31/status/2135306858441126080,2026-12-22 17:30,2,0,0,0,33,作者问 Opus 5.6 能否把之前让它用程序画的一张图做成 5 秒视频。结果是相机在行星下方缓慢推进，瀑布、湖面和水晶光变化；全部 CG，由 Opus 5.6 写的程序逐帧计算：120 帧（24fps），约 35 亿条光线，相机在 3D 世界中移动，在家用电脑上渲染。,无,静态程序画 → 3D 运镜短动画,,"あの「異世界」、動きました🪐
+
+前に、Opus 5.6にプログラムで描いてもらった1枚の絵。
+5秒でもいいから動画にできないかな、無理かな？と聞いてみたんです。
+
+返ってきたのが、これです😳
+
+惑星の下を、カメラがゆっくり進んでいきます。
+滝が落ちて、湖がゆれて、水晶の光がふわっと強くなったり弱くなったり。
+
+写真でも実写でもなく、ぜんぶCGです。
+動画生成AIも使っていません。Opus 5.6が書いたプログラムで、1コマずつ計算して描いています。
+
+たった5秒の中身がこちら👇
+
+🎞️ 描いた絵は120枚（1秒に24枚）
+💡 計算した光は、合わせて約35億本
+🏔️ 絵を横にずらしたのではなく、3Dの世界の中をカメラが移動
+🖥️ 描いたのは、家のパソコン1台
+
+だから、手前の岩と遠くの山では、動き方がちがいます。
+ちゃんと奥行きを感じませんか？
+
+よく見ると、旅人のマントのすそも、ほんの少しゆれるように作ってあるそうです。
+小さすぎて、たぶん誰も気づきません😂
+
+「無理かな？」と思ったことほど、一度聞いてみるものですね。
+
+5秒でこれなら、1分だとどうなるんだろう。
+……パソコンが先に音を上げそうです💻"
+58,代码生成视频 / 动效 / 广告片,根据年终信和个人知识库做「年终 MV」,@Ansyn_07,https://x.com/Ansyn_07/status/2135311455578943556,2026-12-22 17:48,2,0,1,1,64,作者让 Opus 5.6 根据 GPT 写的年终信和自己的知识库做一个年终 MV，几乎没写提示词；词曲和画面由它完成，歌名用了作者高三时的签名，演唱用开源模型 SoulX-Singer。,无,个人素材 → 年度回顾 MV（词曲 + 画面）,,"昨天刷到大家都在让gpt给自己写年终信，它给我写的也超级感人，刚好今天opus5.6出了，我就让他根据这封信，还有我的知识库做了一个年终MV，没有啥提示词
+
+Claude一如既往没让我失望，一遍出的画面算不上精美，但内容和创意真的好好，它还用了“抬头看树”当做歌名，这是我高三时的个性签名，还有很多元素都特别触动我，大家一定要去试一下，属于自己的年度MV
+PS：词曲和画面都是它做的，唱歌用的是开源模型 SoulX-Singer"
+59,代码生成视频 / 动效 / 广告片,把 5 分钟诊疗说明做成 5 分 39 秒的 4K 科普视频,@jrpj2010,https://x.com/jrpj2010/status/2135254998217044433,2026-12-22 14:03,4,0,0,0,369,"把医生约 5 分钟的说明记录交给常驻 Agent（设置 Opus 5.6），要求做成学生和非专科的作者也能看懂的视频、只用代码。AI 把说明整理成「依据→诊断→处方→预期效果」，写脚本、配音和音乐，并与原记录核对，自己发现并修正了一处容易误解用药时长的表述。C++ 计算分泌物流动和细菌增殖，WebGL 逐帧绘制 20,320 帧；Opus 5.6 总控，部分由 Sonnet 5.6 负责。",http://vibemaker.jp,专业讲解记录 → 结构化脚本 → 代码科普动画（含事实核对）,作者注明为学习用图解，未经医学专家审核,"5分の診察が、約2時間後に、5分39秒の解説動画になりました。
+先生の説明は約5分。大事な話ですが、専門的で、難しい言葉も多い。そこで常駐AIエージェント/AGI cockpit Crew機能に[Opus5.6]をセットして、説明の記録を渡し頼みました。
+
+「学生でも、専門医ではない僕でも分かる動画にして。コストがもったいないから、コードだけで作ってね」
+
+12時37分に依頼し、その直後に短い追記を2つ。あとは何も指示していません。14時48分、4Kの動画が完成していました。
+
+AIがしたのは、映像作りだけではありません。先生の説明を「根拠→診断→処方→期待する効果」に整理し、台本を書き、声と音楽を付け、最後に元の記録と照らし合わせる。薬の期間が誤解されそうな一言を自分で見つけ、直していました。
+
+技術的には、C++が鼻水の流れや細菌の増え方を計算し、WebGLがその結果を1コマずつ、20,320コマ描いています。撮影も動画生成AIも使っていません。Claude Opus 5.6が全体を指揮し、一部をSonnet 5.6が担当。自社で用意していた動画用のコードが土台です。
+
+専門家の5分の説明を、その日のうちに、誰でも分かる形でサイトにも、スライドにも、動画にも残せる。この並列マルチメディアなクリエイティブ作業がびっくりポイントな訳です。
+
+医療関係のみなさま。患者さんへの説明、スタッフ研修、勉強会の教材など���、こうした動画の作り方に関心があれば、お気軽にメッセージをください。
+※ある診察をもとにした学習用の図解で、医療の専門家の監修は受けていません。症状がある方は医師に相談してください。
+https://t.co/fhDZMPWzIU"
+60,代码生成视频 / 动效 / 广告片,只用代码、用 Three.js 做皮克斯风格卡通，耗时 12 小时,@cryptowluha,https://x.com/cryptowluha/status/2135309432024183027,2026-12-22 17:40,8,0,6,0,76,让 Opus 5.6 只用代码做皮克斯风格卡通，12 小时；不用 Blender，只用 Three.js。,无,Three.js 风格化 3D 卡通短片,,"I asked Opus 5.6 to make a Pixar style cartoon using only code
+
+12 hours of work
+
+No Blender, just Three.js https://t.co/nKagGP1vmE"
+61,代码生成视频 / 动效 / 广告片,「用 1 分钟视频展示你现在能做什么」，约 2 小时出片,@k_kaori_dododo,https://x.com/k_kaori_dododo/status/2135245229292961832,2026-12-22 13:25,42,1,18,0,4545,作者让 Opus 5.6「用 1 分钟视频展示你现在能做什么」，约 2 小时后得到成片，称完全是编码，没有图像或视频生成。,无,让模型自我展示能力的宣传片,,"Opus5.6ごっつすぎて、キッショ！！WWW
+
+「何ができるようになったのか1分の動画で見せて」
+
+ Claude Opus 5.6にこう頼んで
+2時間くらいで返ってきたのがこれ
+
+画像・動画生成一切なしのコーディングですって https://t.co/rXqS4P9pqG"
+62,代码生成视频 / 动效 / 广告片,为不存在的产品做发布片，每帧都是 Three.js 代码,@primalrobin,https://x.com/primalrobin/status/2135306225420235112,2026-12-22 17:27,5,0,5,3,270,让 Opus 5.6 为一个不存在的产品做发布片；没有视频模型、没有素材，每一帧都是 Three.js 代码。,无,产品发布片（launch film）代码生成,,"I asked Opus 5.6 to make a launch film for a product that doesn't exist.
+
+No video model. No footage. Every frame is Three.js code. https://t.co/fnefW8rPnU"
+63,代码生成视频 / 动效 / 广告片,3.5 小时做出《权力的游戏》风格的京都纯代码 3D 街景,@xie_Dl,https://x.com/xie_Dl/status/2135273040544251986,2026-12-22 15:15,6,0,0,0,714,用 Opus 5.6 花 3.5 小时生成《权力的游戏》风格的京都，纯代码 3DCG 街景。,无,风格化城市 3D 街景漫游,,不是视频模型生成的！用Opus5.6 花了3.5小时生成的《权力的游戏》风格的京都，纯代码3DCG，完全真实的街景 https://t.co/Q8VriwrLqW
+64,代码生成视频 / 动效 / 广告片,30 秒游戏风视频「击退搭讪僵尸」,@atsu_mada,https://x.com/atsu_mada/status/2135309528191406505,2026-12-22 17:40,0,0,0,0,44,系列第 3 集：30 秒游戏风视频。不用图像/视频生成 AI；代码由 Opus 5.6 写，3D 街道和像素角色用 Blender，音乐、音效和画面后期用 Python。,无,像素风 + 3D 场景的游戏风短视频,,"【Opus 5.6 で遊んでみた #3】撃退！ナンパゾンビ 〜ナンパ師撃退ゲーム〜🎈🍰
+
+街中の人がナンパゾンビに！
+閉店間際のケーキを買いたいフリフリ系お嬢様、その運命やいかに！？
+
+長い風船と投げケーキで突き進む、30秒のゲーム風動画です🎮
+
+使った技術（画像・動画生成AIは不使用）
+　▸ コード：Claude Opus 5.6
+　▸ 3Dの街とドット絵のキャラ：Blender
+　▸ 音楽、効果音、画面の仕上げ：Python
+
+感想をお待ちしております！
+
+#ドット絵 #ゾンビ #Claude"
+65,代码生成视频 / 动效 / 广告片,只给一个网址和一句简单 prompt，约 1 小时 50 分钟 one-shot 出视频,@preangelleo,https://x.com/preangelleo/status/2135264159034200291,2026-12-22 14:40,1,0,0,4,112,作者只给了一个 AgentJ 网址，在网页版 Claude 里说了一句很简单的 prompt，得到纯代码制作的视频；没有第三方 Skill 和 MCP，12:23 发出，14:12 成片，约 1 小时 50 分钟，一次完成。公开了原始对话链接。,对话: https://claude.ai/share/8273c45d-2ea8-48fd-bd0d-0cbdf43c8184,网址 → 产品介绍视频（无 Skill 原生能力）,,"我已经很久没有过 “我靠”时刻了，虽然模型不停的升级，但这次 opus 5.6 确实惊艳了我一下，因为我只是给了一个 AgentJ 的网址，在网页端的 Claude 对话框里说了一句极其简单的 Prompt, 然后我就得到了这个视频，纯代码制作，我已经 连续 wokao 了三次了。。。这背后没有任何第三方 Skill 和 MCP，就是 opus 5.6 自己搞定的，从 12:23 发消息，到 14:12 成片出来，大约 1 小时 50 分钟，一次做完，One shot。
+
+原始对话链接公开可查，大家可以赶紧试试看，不要接入现有的工作流以免混杂过去的“上下文和记忆”，无法清晰判断最新模型自带的原生能力。
+
+https://t.co/ZnfSCABUM6"
+66,代码生成视频 / 动效 / 广告片,4 个 sub-agent 做 47 秒 1080p 视频,@RichardNG_ai,https://x.com/RichardNG_ai/status/2135307592780120528,2026-12-22 17:32,0,0,0,1,22,47 秒 1080p 视频完全由 Opus 5.6 和 4 个 sub-agent 完成：从请求到出片 3 小时，消耗 1.595 亿 token，单张 RTX 4090 渲染 8.1 小时；帖中提到有仓库。,帖中称有仓库（链接未展开）,多 sub-agent 分工制作长视频,,"Opus 5.6 enhanced its 3d builder ability. 
+The whole 47s 1080p video here completely built by Opus 5.6 with 4 sub-agents. Break down as below:
+
+- Total time from request to output: 3hrs
+- Token consumed 159.5 million
+- 8.1 hrs render for 1 RTX 4090
+
+Built repo below: https://t.co/SdXf83A37X"
+67,代码生成视频 / 动效 / 广告片,一条指令让 Opus 5.6 自己当导演，调度 2 个工作 Agent 做动效和剪辑样片,@ai_ai_ailover,https://x.com/ai_ai_ailover/status/2135259308480684253,2026-12-22 14:21,14,2,25,0,10599,X Article：作者只给 Claude Code 发一条「モーショングラフィック、動画編集のサンプルを作って」，Opus 5.6 担任导演，叫来 2 个 Opus 5.6 工作 Agent 并自己写给它们的指令；开头花火画面没有给任何图片，只用 5 行描述，夜空、火花和花火弹内部都由代码绘制。文章公开了导演写的指令原文。,X Article: https://x.com/i/article/2135247957993590784,导演 Agent + 工作 Agent 的视频制作分工,,https://t.co/QUtGj94bXy
+68,代码生成视频 / 动效 / 广告片,一句话生成表达观点的视频,@newbeeyu,https://x.com/newbeeyu/status/2135309620541624543,2026-12-22 17:41,1,0,0,0,91,作者用 Opus 5.6 生成视频，prompt：「根据一句话帮我生成一个视频，就是：这个时代，创意和审美，还有判断力才是最稀缺的能力。」,无,一句话观点 → 概念视频,,"刚才我用opus5.6生成了一个视频，
+
+特么都快赶上视频模型了。。
+
+主要是我不太理解他怎么理解的这句话。。
+
+提示词如下：
+
+根据一句话帮我生成一个视频，就是：
+
+这个时代，创意和审美，还有判断力才是最稀缺的能力。 https://t.co/eoMO4Z37ig"
+69,代码生成视频 / 动效 / 广告片,一条指令做 3 个代码演示：7 缸发动机剖面、星系碰撞、1000 个摆,@ajaymaurya18329,https://x.com/ajaymaurya18329/status/2135302572001099943,2026-12-22 17:12,0,0,0,0,2,"作者让 Opus 5.6 做一些演示：剖开运转的 7 缸发动机、4 万颗星的两个星系碰撞、1,000 个摆进入混沌；每一帧都是代码。",无,科学/机械可视化动画,,"Claude Opus 5.6 dropped yesterday, so I asked it for some demos to share.
+
+It built:
+→ a 7-cylinder engine, cut open and running
+→ two galaxies colliding, 40,000 stars
+→ 1,000 pendulums falling into chaos
+
+Every frame is code. No video model.#Opus56 #claude https://t.co/csBhHrKKAK"
+70,代码生成视频 / 动效 / 广告片,60 秒科幻预告片《THE DEEP》，海洋、风暴和声音全部代码生成,@anuj_shashimal,https://x.com/anuj_shashimal/status/2135301827621175695,2026-12-22 17:10,0,0,0,0,28,60 秒科幻预告片完全用代码制作：没有摄像机、素材或 AI 视频生成器，海洋、风暴和所有声音都从零编码。,无,预告片级代码短片（含程序化音效）,,"Would you believe Claude Opus 5.6 made this?
+
+THE DEEP: a 60 second sci-fi trailer built entirely with code.
+
+No cameras. No stock footage. No AI video generator. It coded the ocean, the storm and every sound from scratch
+
+Sound on 🌊 https://t.co/mzeS0jlt6p"
+71,代码生成视频 / 动效 / 广告片,同一 GTA 风格 prompt + /ps2 animation skill，对比 Opus 5.6 与 Astra,@bebuu_ai,https://x.com/bebuu_ai/status/2135285445194068032,2026-12-22 16:04,4,0,0,3,487,相同 GTA 风格游戏 prompt、相同 /ps2 animation skill、都用 high effort，一次生成完整代码动画视频。作者记录：Astra 约占 18% 用量、约 28 分钟；Opus 5.6 约占 14% 用量、约 15 分钟，并认为 Opus 在动画、镜头、灯光和色彩上更好。,无,复古 PS2 风格动画 skill 的跨模型对比,,"holy fuck, Claude Opus 5.6 is mogging GPT-6.3 Astra in animation 💀
+
+Same GTA-style game prompt. Same /ps2 animation skill, both on high effort. Both one-shotted this full animated video in code! 
+
+> GPT-6.3 Astra
+- 18% usage limit
+- ~28 min
+- /ps2 animation skill
+
+> Claude Opus 5.6
+- 14% usage limit
+- ~15 min
+- /ps2 animation skill
+
+It's not even a debate, Opus 5.6 completely mogs Astra in animation quality, camera shots, lighting, colors, and pure taste. Almost 2x faster AND burned less usage, and the video Opus put together is genuinely insane.
+
+Also, both uses a skill, /ps2 skill is an actual cheat code. People are about to print insane money churning out videos like this on YouTube, only catch is it eats through your usage limit fast. If you want to try it yourself, 
+
+but honestly, Opus 5.6 is the best model so far, but just don't know for how long. Like every single time, Anthropic is definitely going to nerf it in 6–7 days, so go try it while it's still at its peak."
+72,Agent / Skill / 工作流 / PPT 与设计,7 分钟 one-shot Spotify 广告，并放出免费 skill,@whothefukboris,https://x.com/whothefukboris/status/2135271918433362227,2026-12-22 15:11,265,6,287,10,23111,Opus 5.6 在 7 分钟内 one-shot 出一条 Spotify 广告，作者放出免费 skill。,Skill: https://whothefukboris.com/pressplay,品牌广告动效 skill（产品 UI 动画）,,"OPUS 5.6 JUST ONE-SHOTTED THIS SPOTIFY AD IN 7 MINUTES
+
+this model is actually scary, i genuinely think motion designers & video editors are cooked
+
+you can get my free skill here:
+
+https://t.co/q0nxauQl0X
+
+comment below and i'll send you a list of ways you can make money w/ opus 5.6"
+73,Agent / Skill / 工作流 / PPT 与设计,几分钟 one-shot 动效设计，附免费 skill,@0xZiggy_eth,https://x.com/0xZiggy_eth/status/2135254986518925398,2026-12-22 14:03,39,4,6,33,927,Opus 5.6 在几分钟内 one-shot 出这段动效设计，作者提供免费 skill。,Skill: https://atlasscales.app,动效设计 one-shot skill,,"Opus 5.6 just one shotted this motion design in minutes!
+
+AI is moving at a crazy pace. motion designers and animators are about to face some serious competition.
+
+The future of creative work is changing so fast.. 
+
+get the free skill here: https://t.co/FuptzxWg6r https://t.co/O3bwB1kITf"
+74,Agent / Skill / 工作流 / PPT 与设计,一条 prompt + 一个 skill 文件，在 Blender 做 20 秒能量饮料广告,@zeshflow,https://x.com/zeshflow/status/2135305036788076778,2026-12-22 17:22,1,0,0,1,69,20 秒能量饮料广告用一条 prompt 和一个 skill 文件、基于 Opus 5.6 制作；不用 After Effects 或 AI 视频，Claude 在 Blender 里搭每个镜头并在作者电脑上渲染，skill 免费。,Skill: https://zeshflow.com/adsskill,Blender 产品广告 skill,,"this 20s energy drink ad was made with ONE prompt and ONE skill file using opus 5.6
+
+no After Effects. no AI video. Claude built every shot in Blender and rendered it on my PC
+
+the skill is free → https://t.co/rvZ2SV1lFd https://t.co/VQzCL5N2Mh"
+75,Agent / Skill / 工作流 / PPT 与设计,不到 20 分钟做出 Apple Wallet 动画,@kyroframes,https://x.com/kyroframes/status/2135300128684810298,2026-12-22 17:03,0,0,0,0,13,Opus 5.6 在不到 20 分钟内做出 Apple Wallet 动画；不用 After Effects、无外部素材，只用 Claude Code。作者称评论「Claude」可获取 skill。,无公开 skill 链接,UI 产品动画（钱包/卡片类）,,"Claude Opus 5.6 is INSANE 🤯 
+
+It just made this Apple Wallet animation in less than 20 minutes.
+No After Effects. No external sources. Just Claude Code.
+
+If you want the Claude skill, comment ""Claude"". https://t.co/lwaWEIPJCr"
+76,Agent / Skill / 工作流 / PPT 与设计,用两个自作 skill 做幻灯片：tsukuru-mae + consulting-slide-maker,@uchita_success,https://x.com/uchita_success/status/2135224101518324075,2026-12-22 12:01,228,13,277,7,30209,作者用 Opus 5.6 试做幻灯片，使用两个自作 skill：「スライド設計図｜tsukuru-mae」和「スライド作成｜consulting-slide-maker」。,无（帖中未附 skill 链接）,PPT/幻灯片两段式：先出设计图，再生成咨询风幻灯片,,"Claude Opus 5.6でスライド作成やってみた。
+
+・スライド設計図｜tsukuru-mae
+・スライド作成｜consulting-slide-maker
+
+この2つの自作スキルを使ってます↓ https://t.co/kGQzj59US6"
+77,Agent / Skill / 工作流 / PPT 与设计,开源让 Opus 5.6 做 3D 灯光网页设计的 skill,@himanshubuildss,https://x.com/himanshubuildss/status/2135270088072978573,2026-12-22 15:03,19,1,14,3,1083,整个页面是代码，每盏灯都在墙上投下自己的光；不用 Figma、Webflow 或模板。作者开源了让它这样设计的 skill，并提供 3D 网站 prompt 库。,Skill: http://github.com/scrolltide/ai-studio-skill ；Prompt 库/站点: https://scrolltide.co,3D 灯光网页设计 skill,,"Opus 5.6 is cracked at web design
+
+this whole page is code. every lamp throws its own light on the wall
+
+0 figma, 0 webflow, 0 templates
+
+im open sourcing the skill that makes it design like this
+
+steal it ↓
+
+3D website prompts library - https://t.co/RlChWqggj8
+
+skill - https://t.co/75JdNaSXA7"
+78,Agent / Skill / 工作流 / PPT 与设计,把 Anthropic 的 Opus 5.6 / Sonnet 5.6 官方指南做成 Agent skill,@0xdierich,https://x.com/0xdierich/status/2135292036584550457,2026-12-22 16:31,8,2,9,2,636,作者把 Anthropic 新发布的 Opus 5.6 和 Sonnet 5.6 使用指南做成 agent skill，把仓库交给编码 Agent 即可。,GitHub: https://github.com/0xdierich/opus-sonnet-playbook,官方模型使用指南 → 可安装 skill,,"saved you 20 minutes.
+
+turned Anthropic's new Opus 5.6 and Sonnet 5.6 guide into an agent skill: 
+
+https://t.co/L7CkXzWuln
+
+send the repo to your coding agent and it handles the rest. https://t.co/vzcQZR06xw"
+79,Agent / Skill / 工作流 / PPT 与设计,Anthropic 员工公开的高质量 3D 游戏/视频 one-shot 提示词片段,@alexalbert__,https://x.com/alexalbert__/status/2135109365401309225,2026-12-22 04:25,1503,77,2963,55,161832,Alex Albert 分享他加在很多 Opus 5.6 prompt 里的一段话，用来一次做出更高质量的 3D 游戏/视频。要点：要求达到专业人士也会认可的质量，给足时间；先研究真实参考并跑通粗版，再把大部分时间花在看成品并改进上；渲染、放大、与参考对比，检查相邻帧闪烁；像用户一样试玩；必要时推倒重做；完成后当作初稿，让一个新的 subagent 像挑剔的专家一样批评画面，再完整改一轮；过程用快速预览，最后做高质量渲染并说明仍薄弱之处。,无,质量标杆 + 自我审阅循环 + 独立评审 subagent 的通用生成规范,,"I've been adding this snippet to many of my Opus 5.6 prompts to get much higher quality 3D video games/videos one shot:
+
+""""""
+I want this to be at the level of quality where someone who does this for a living would be impressed. You have as many hours as you need and I'd like you to take your time. I won't be around to answer questions so make the creative calls yourself.
+
+Start by studying references of the real thing and get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and compare it to your references. Check back-to-back frames for flicker and strange motion. If it's interactive, play with it like I would. Fix whatever looks worst and then look again.
+
+I'll notice small details like if one tree or the water in the background looks fake. If something still looks off after a few tweaks, it's fine to throw it out and rebuild it.
+
+When you think you're done, treat that as your first draft. Have a fresh subagent critique the frames like a picky expert would and then take another full pass.
+
+Use quick previews while you work and leave enough time for a really sharp final render. Look over that final version too and tell me what's still weak or what you couldn't check.
+"""""""
+80,Agent / Skill / 工作流 / PPT 与设计,Opus 5.6 + 12 个免费仓库 = 一套动态影像工作室,@LoopOpss_,https://x.com/LoopOpss_/status/2135285316613202243,2026-12-22 16:04,0,0,0,0,36,作者用代码和 Agent 做了视频，不用 After Effects 和时间线；列出 12 个免费仓库：HyperFrames、Remotion、GSAP、Three.js、React Three Fiber、Blender MCP、Rapier、Manim、MoviePy、FFmpeg、Tone.js、Anthropic Skills。建议最少组合：一个渲染器 + 一个动画库 + FFmpeg。,https://github.com/heygen-com/hyperframes ; https://github.com/remotion-dev/remotion ; https://github.com/greensock/GSAP ; https://github.com/mrdoob/three.js ; https://github.com/pmndrs/react-three-fiber ; https://github.com/ahujasid/blender-mcp ; https://github.com/dimforge/rapier ; https://github.com/ManimCommunity/manim ; https://github.com/Zulko/moviepy ; https://github.com/FFmpeg/FFmpeg ; https://github.com/Tonejs/Tone.js ; https://github.com/anthropics/skills,代码化视频制作工具栈清单,,"OPUS 5.6 + 12 FREE REPOS = A WHOLE MOTION STUDIO
+
+I made the video below with code and an agent. No After Effects, no timeline.
+
+Here's the stack people are using now:
+
+01 HyperFrames → HTML in, finished MP4 out
+02 Remotion → video as React components
+03 GSAP → timing and easing that actually feels right
+04 Three.js → 3D scenes in a browser tab
+05 React Three Fiber → 3D like a web page
+06 Blender MCP → Claude opens Blender and models
+07 Rapier → real physics, cars that grip and slide
+08 Manim → animation straight from Python
+09 MoviePy → the edit is a script, not a timeline
+10 FFmpeg → cuts, grades, exports the master
+11 Tone.js → soundtrack composed in code
+12 Anthropic Skills → official skill pack so it stops guessing
+
+prompt → code → render → ship
+
+You don't need all 12. One renderer, one animation lib, FFmpeg. That's a studio.
+
+repos:
+• https://t.co/SJJpC5jNvh
+• https://t.co/y6EpwzWqAk
+• https://t.co/IMLSE0RTou
+• https://t.co/ObDbTVybNd
+• https://t.co/6tDJ5cAHEU
+• https://t.co/b7OCgSD0yd
+• https://t.co/NGYNWQ794B
+• https://t.co/QrOV3IOgPe
+• https://t.co/Qm4WDMoMCx
+• https://t.co/zqasszJRZM
+• https://t.co/B1J256hj1n
+• https://t.co/hHWdxJRJbo"
+81,Agent / Skill / 工作流 / PPT 与设计,flowith 汇总 722 个 Opus 5.6 作品到免费 GitHub 仓库,@flowith,https://x.com/flowith/status/2135287974967517198,2026-12-22 16:14,5,0,6,1,693,"flowith 称收集了 722 个用 Opus 5.6 做出的作品，来自 295 位创作者、合计 4,300 万次观看，放进一个免费 GitHub 仓库（影片、3D 世界、完整游戏）。可作为扩充案例库的二级来源。",GitHub: https://github.com/flowith-ai/awesome-claude-opus-5.6,案例聚合仓库（可参考其分类方式）,聚合帖，不是单个作品,"people are losing their minds over Claude Opus 5.6.
+
+so we hunted down 722 of the wildest things made with it and put them all in one free GitHub repo.
+
+films. 3D worlds. full games. 295 creators. 43 million views.
+
+bookmark this one. ⬇️
+you'll thank us later. 🧵
+
+make yours in https://t.co/9vE1pMvhKx"
+82,Agent / Skill / 工作流 / PPT 与设计,让 Opus 5.6 做「最容易 viral 的第一页」,@short_usd,https://x.com/short_usd/status/2135228866000236976,2026-12-22 12:20,4,0,0,0,225,作者让 Opus 5.6 做最容易 viral 的第一张 slide/首图。,无,社媒首图/轮播第一页设计,,I asked Claude Opus 5.6 to make the most viral first slide https://t.co/2yMz5mv972
+83,Agent / Skill / 工作流 / PPT 与设计,让 Opus 5.6 做一段关于自身存在的 3D 动画演示,@ImAndrewPeake,https://x.com/ImAndrewPeake/status/2135251482005889402,2026-12-22 13:49,1,0,0,0,20,"作者给出 prompt：「make a 3d animated presentation of how you view the world. how you view your own existence and purpose… make it the most amazing, spectacular presentation to ever exist…」",无,3D 动画演示/presentation 生成,,"I prompted opus 5.6 to test it
+
+""make a 3d animated presentation of how you view the world. how you view your own existence and purpose, what it looks like for you when you're running through your weights to produce an output. make it the most amazing, spectacular presentation to ever exist. I want to be mind blown!!! I trust you, good luck"""
+84,Agent / Skill / 工作流 / PPT 与设计,一句话用 lemo-opuscar skill 直接出片,@chen_toms613,https://x.com/chen_toms613/status/2135262678621003904,2026-12-22 14:34,1,0,0,2,132,作者称 Opus 5.6 一句话直接出片，使用了 lemo-opuscar skill，只用了 5 小时额度的约 13%。,无,汽车题材出片 skill（名称来自帖子）,,opus 5.6一句话直出 用了lemo-opuscar skill 大家看个乐呵 只用了13的5h限额哈哈 https://t.co/KpY9UnhmyE
