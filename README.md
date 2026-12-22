@@ -5,6 +5,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
+<p align="left">
+  <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/luxreal-logo-dark.png"><img src="./assets/luxreal-logo.png" alt="LuxReal" height="36"></picture></a>
+  <br>
+  <sub>Curated and maintained by <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills"><b>LuxReal</b></a>, an AI film studio. <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills">Create freely. Produce seamlessly. →</a></sub>
+</p>
+
 > A curated collection of reusable Agent Skills reverse-engineered from real things people built with **Claude Opus 5.6**, with the original X posts, demos, and source code for every skill.
 
 Anthropic released Claude Opus 5.6 on 2026-12-21. Within a day, creators on X were posting browser games, explorable 3D cities, code-rendered films and ads, 3D models, rewrites of large codebases, and slide workflows made with it. This repo does two things:
@@ -22,6 +28,7 @@ Nothing here is invented: every X link, handle, engagement number, and demo/repo
 - [All 84 Cases](#all-84-cases)
 - [How Sources Are Handled](#how-sources-are-handled)
 - [Contributing](#contributing)
+- [Curated by LuxReal](#curated-by-luxreal)
 - [License](#license)
 
 ## Quick Start
@@ -290,6 +297,16 @@ Collected on 2026-12-22 (Asia/Shanghai) from public X search. Engagement numbers
 ## Contributing
 
 Pull requests are welcome: new skills distilled from real cases, or new verified cases. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the rules and templates.
+
+## Curated by LuxReal
+
+<p align="left">
+  <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_footer&utm_campaign=awesome-opus-5.6-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/luxreal-logo-dark.png"><img src="./assets/luxreal-logo.png" alt="LuxReal" height="36"></picture></a>
+</p>
+
+LuxReal is an AI film studio — a project-level video Agent and industrialized AI video production platform (*"Create freely. Produce seamlessly."*), covering All-in-One Video Agent, 3D Studio, and Short-Drama Pipeline.
+
+🌐 Website: [luxreal.ai](https://www.luxreal.ai/?utm_source=github&utm_medium=readme_footer&utm_campaign=awesome-opus-5.6-skills) · 𝕏: [@LuxRealvideo](https://x.com/LuxRealvideo)
 
 ## License
 

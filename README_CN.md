@@ -5,6 +5,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
+<p align="left">
+  <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/luxreal-logo-dark.png"><img src="./assets/luxreal-logo.png" alt="LuxReal" height="36"></picture></a>
+  <br>
+  <sub>由 <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills"><b>LuxReal</b></a> 策划与维护。LuxReal 是 AI 制片厂。<a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-opus-5.6-skills">创作自由，生产有序 →</a></sub>
+</p>
+
 > 从大家用 **Claude Opus 5.6** 真实做出来的作品里，反向提炼出可直接安装复用的 Agent Skill 合集。每个 Skill 都附原作者的 X 原帖、Demo 和源码链接。
 
 Anthropic 于 2026-12-21 发布 Claude Opus 5.6。发布后一天内，X 上的创作者就晒出了用它做的浏览器游戏、可探索的 3D 城市、代码渲染的影片和广告、3D 模型、大型代码库改写和幻灯片工作流。这个仓库做两件事：
@@ -22,6 +28,7 @@ Anthropic 于 2026-12-21 发布 Claude Opus 5.6。发布后一天内，X 上的�
 - [全部 84 条案例](#全部-84-条案例)
 - [出处处理原则](#出处处理原则)
 - [参与贡献](#参与贡献)
+- [由 LuxReal 策划与维护](#由-luxreal-策划与维护)
 - [许可证](#许可证)
 
 ## 快速开始
@@ -290,6 +297,16 @@ flowchart LR
 ## 参与贡献
 
 欢迎提交 PR：从真实案例提炼的新 Skill，或新的已核实案例。规范和模板见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+
+## 由 LuxReal 策划与维护
+
+<p align="left">
+  <a href="https://www.luxreal.ai/?utm_source=github&utm_medium=readme_footer&utm_campaign=awesome-opus-5.6-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/luxreal-logo-dark.png"><img src="./assets/luxreal-logo.png" alt="LuxReal" height="36"></picture></a>
+</p>
+
+LuxReal 定位 AI 制片厂，是项目级视频 Agent 与工业化视频生产平台（Slogan：「创作自由，生产有序」），涵盖全能视频 Agent、3D 片场与短剧流水线三条业务线。
+
+🌐 官网：[luxreal.ai](https://www.luxreal.ai/?utm_source=github&utm_medium=readme_footer&utm_campaign=awesome-opus-5.6-skills) · 𝕏：[@LuxRealvideo](https://x.com/LuxRealvideo)
 
 ## 许可证
 
